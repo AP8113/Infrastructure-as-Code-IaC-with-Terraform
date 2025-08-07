@@ -1,5 +1,5 @@
 
-# DevOps Internship - Task 4: Infrastructure as Code (IaC) with Terraform
+# DevOps Internship - Task 3: Infrastructure as Code (IaC) with Terraform
 
 ## Overview
 This repository contains the Terraform configuration files and execution logs for provisioning a local Docker container using Terraform as part of the DevOps internship task. The goal was to understand Infrastructure as Code (IaC) principles and Terraform's workflow by creating and managing a Docker container.
@@ -70,7 +70,35 @@ This repository contains the Terraform configuration files and execution logs fo
 - **Providers**: Plugins (e.g., Docker) interface with APIs to manage resources.
 
 ---
- 
+  ## Interview questions
+1. What is IaC?
+   IaC (Infrastructure as Code) is managing and provisioning infrastructure using code instead of manual processes.
+
+2. How does Terraform work?
+   Terraform reads configuration files, plans changes, and applies them to create/update infrastructure using cloud provider APIs.
+
+3. What is Terraform state file?
+   The state file (terraform.tfstate) stores the current state of infrastructure, used to track changes and updates.
+
+4. Difference between apply and plan:
+    plan shows what Terraform will do.
+     apply actually makes the changes.
+
+5. What are Terraform providers?
+   Providers are plugins that let Terraform interact with APIs (e.g., AWS, Azure, GCP).
+
+6. What is resource dependency?
+   Terraform automatically builds resources in order based on their dependencies using a dependency graph.
+
+7. How do you handle secret variables?
+   Use environment variables, .tfvars files (excluded from version control), or secret managers like AWS Secrets Manager or Vault.
+
+8. Explain the benefits of Terraform:
+    Automates infrastructure setup
+    Version-controlled code
+    Works across multiple clouds
+    Easy rollback and reproducibility
+
 ### **Conclusion**  
 
 This task provided hands-on experience with **Infrastructure as Code (IaC)** using Terraform to provision and manage a Docker container. By writing the `main.tf` configuration, executing Terraform commands (`init`, `plan`, `apply`, `destroy`), and analyzing the state file, I gained a deeper understanding of key IaC principles, including:  
